@@ -1,0 +1,6 @@
+body { font-family: system-ui, sans-serif; background: #10101a; color: #f2f2f8; margin: 0; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+label { display: block; margin: 16px 0; }
+select, textarea { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #33334d; background: #1a1a2b; color: inherit; }
+button { width: 100%; padding: 14px; border: 0; border-radius: 12px; background: #7c5cff; color: #fff; font-weight: 700; cursor: pointer; }
+pre { white-space: pre-wrap; background: #1a1a2b; padding: 14px; border-radius: 12px; min-height: 48px; }

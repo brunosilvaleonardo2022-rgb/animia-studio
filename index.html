@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animia Studio — Estúdio de Animação</title>
+<link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+<main>
+  <h1>🎬 Animia Studio</h1>
+  <p>Plataforma de IA para criação de vídeos animados em diversos estilos.</p>
+
+  <label>Estilo
+    <select id="estilo"></select>
+  </label>
+
+  <label>Sua ideia
+    <textarea id="ideia" rows="3" placeholder="Ex.: pessoas subindo uma escada até uma casinha nas nuvens"></textarea>
+  </label>
+
+  <label>Som
+    <select id="som">
+      <option value="sem fala, apenas trilha musical no estilo do tema">Sem fala, só trilha</option>
+      <option value="narração em português brasileiro">Com narração</option>
+      <option value="sem som">Sem som</option>
+    </select>
+  </label>
+
+  <button id="gerar">Montar prompt, roteiro e descrição</button>
+
+  <h2>Prompt do vídeo</h2>
+  <pre id="prompt"></pre>
+  <h2>Roteiro</h2>
+  <pre id="roteiro"></pre>
+  <h2>Descrição para postar</h2>
+  <pre id="descricao"></pre>
+</main>
+<script src="src/app.js"></script>
+</body>
+</html>
